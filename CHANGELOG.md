@@ -44,6 +44,8 @@ match it. Release notes are composed from a version's section below.)_
 
 ### Added
 - **Speed priority per person.** In a person's settings you can now choose High, Normal, or Low. When the line is busy, High is served first, Normal keeps a fair share, and Low uses only the spare speed left over. When the line is not busy, everyone still gets their full speed. Priority never raises anyone's speed limits, and leaving everyone on Normal (the default) changes nothing at all.
+### Added
+- **Backups you can download and restore (System → Backup).** Netrex now saves a dated copy of your settings and data by itself — daily by default, keeping the last 7, and old copies are deleted so the disk never fills up. You can change how often and how many, back up right now, or download a copy to keep somewhere safe. To put one back, pick it from the list or upload the file and type RESTORE to confirm: the file is checked first, a copy of the current state is saved automatically, then the gateway restarts with the restored settings (you sign in again with the password from the backup). A backup file contains secrets — your dashboard password and the PPPoE login — so keep downloads somewhere safe, like a password file.
 
 ## [0.6.7] — 2026-12-14
 
