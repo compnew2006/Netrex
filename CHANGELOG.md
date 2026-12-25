@@ -6,7 +6,7 @@ language: what changed and how it affects you.
 _(For developers: versions live in `quota/version.py`; a release tag must
 match it. Release notes are composed from a version's section below.)_
 
-## [0.6.7.1] — fork build (compnew2006)
+## [0.6.8] — fork build (compnew2006)
 
 Fork release on top of upstream v0.6.7 with thirteen community fixes and features merged together. Not an upstream release.
 
