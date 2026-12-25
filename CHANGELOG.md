@@ -54,6 +54,8 @@ match it. Release notes are composed from a version's section below.)_
 ### Fixed
 - **A person with a fixed allowance of 0 GB no longer shows as "Unlimited"** in the People list, the person card and the Overview. "Unlimited" now only means truly exempt; a waiting/unassigned person says so.
 - **"Disabled (0 GB — unassigned)" can be chosen again** in a person's allowance settings. Before, once a person left that state there was no way back except a fixed allowance of 0, which also kept them in some totals. Disabled people take no share of the package.
+### Added
+- **Quota unit choice (GB or GiB).** Netrex counted usage in GiB (1024-based) while most internet providers count their bundle in GB (1000-based), so the provider's number always looked about 7% higher and a bundle typed here really allowed more traffic than the provider's. The Quota page now has a unit choice: keep GiB (the default — nothing changes) or switch to GB so the numbers match your provider exactly. Switching re-reads every quota number in the new unit.
 
 ## [0.6.7] — 2026-12-14
 
