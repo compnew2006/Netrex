@@ -29,6 +29,11 @@ match it. Release notes are composed from a version's section below.)_
 - **Exempt people no longer show a confusing percentage.** Someone exempt from quota used to show both "unlimited" and a percentage of an allowance that does not apply to them. The card now just shows the exempt badge.
 - **The Quota page shows how the package is divided.** It now states how much is allocated to people out of the package size, how much is reserved for the gateway box itself, and whether anything is left unallocated or the allowances add up to more than the package.
 - **Speed limits list shows person limits too.** The Network page only listed device speed caps, so limits set on a person looked missing. Both are now listed, each labelled as a person limit or a device limit. The page also warns — without blocking you from saving anything — when shaping is off while limits are set, when a line total is zero, when a limit is at or above the whole line speed, or when person limits add up to more than the line.
+### Added
+- **You can now turn local IPv6 off (or back on) from the Internet page.** Devices normally get a private IPv6 address on your home network even when your line has no IPv6 internet. If you would rather run IPv4 only, flip the new switch on the IPv6 card — it applies right away, is remembered after restarts and updates, and your internet, address assignment and DNS keep working either way. Nothing changes until you flip it: the switch starts in the same position your box already uses.
+
+### Changed
+- **An IPv4-only line no longer looks like an IPv6 fault.** When your provider gives no IPv6 internet, the IPv6 card now says "IPv4-only by design" and explains that devices use IPv4 for the internet while keeping their local addresses — instead of "Not available" with a failure message. The log also stops repeating the same "no IPv6" line every few minutes. If IPv6 internet was working and then breaks, you still get the warning, exactly as before.
 
 ## [0.6.7] — 2026-12-14
 
