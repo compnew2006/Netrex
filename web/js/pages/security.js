@@ -246,7 +246,6 @@ function firewallTab(ctx) {
             () => { if (c.geo_block === true) { c.geo_block = false; edit(); ctx.touch(); } }, !on);
         })(),
         row(t("fw.wanconf"), wanSub, c.wan_confirmed === true, wanToggle))),
->>>>>>> origin/fix/p2-bundle
 
     h("section", { class: "card c6" },
       h("header", { class: "card-h" }, h("div", {}, h("h3", {}, t("fw.loginprot")), h("span", { class: "sub" }, t("fw.loginprot.d")))),

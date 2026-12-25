@@ -14,7 +14,7 @@ const vendorOf = (d) => {
 // "Unknown device · <vendor ·> <MAC>" (vendor only when known).
 export function deviceLabel(d) {
   if (!d) return t("pp.unknown_device");
-  const name = clean(d.name) || clean(d.hostname);
+  const name = clean(d.name) || clean(d.hostname) || clean(d.mdns_name);
   if (name) return name;
   const vendor = vendorOf(d);
   const mac = clean(d.mac);
@@ -40,6 +40,7 @@ export function personLabel(u) {
 // the percentage instead of sitting next to it.
 export function quotaState(u) {
   if (u && (u.exempt_quota || u.bypass)) return "exempt";
+  if (u && u.quota_mode === "disabled") return "disabled";
   if (!u || !(Number(u.allowance_gb) > 0)) return "unlimited";
   return "metered";
 }

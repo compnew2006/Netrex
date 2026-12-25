@@ -46,6 +46,14 @@ match it. Release notes are composed from a version's section below.)_
 - **Speed priority per person.** In a person's settings you can now choose High, Normal, or Low. When the line is busy, High is served first, Normal keeps a fair share, and Low uses only the spare speed left over. When the line is not busy, everyone still gets their full speed. Priority never raises anyone's speed limits, and leaving everyone on Normal (the default) changes nothing at all.
 ### Added
 - **Backups you can download and restore (System → Backup).** Netrex now saves a dated copy of your settings and data by itself — daily by default, keeping the last 7, and old copies are deleted so the disk never fills up. You can change how often and how many, back up right now, or download a copy to keep somewhere safe. To put one back, pick it from the list or upload the file and type RESTORE to confirm: the file is checked first, a copy of the current state is saved automatically, then the gateway restarts with the restored settings (you sign in again with the password from the backup). A backup file contains secrets — your dashboard password and the PPPoE login — so keep downloads somewhere safe, like a password file.
+### Added
+- **Devices that change their address no longer multiply.** Phones and tablets rotate their private network address, so one device could appear as several rows, each with part of its usage. Netrex now learns each device's own name (from its connection request and its announcements on the home network), shows it next to the device, and — when two rows share a name — suggests on the People page that they are the same device. Merging is always your tap, never automatic: all usage history is kept and added together, and if the device comes back under its old address it is recognised as the same device instead of a new unknown one.
+- **Long-gone devices tidy themselves away.** A device not seen for 30 days (adjustable, can be switched off) moves to an "Archived devices" section at the bottom of the People page instead of cluttering the list. Nothing is deleted, its usage still counts, and it comes back by itself the moment it reconnects. You can also archive or restore a device by hand from its card.
+- **A new device waiting for assignment now appears under "Needs attention"** on the Overview, and tapping it opens People & Devices on that device so you can assign, merge or block it.
+
+### Fixed
+- **A person with a fixed allowance of 0 GB no longer shows as "Unlimited"** in the People list, the person card and the Overview. "Unlimited" now only means truly exempt; a waiting/unassigned person says so.
+- **"Disabled (0 GB — unassigned)" can be chosen again** in a person's allowance settings. Before, once a person left that state there was no way back except a fixed allowance of 0, which also kept them in some totals. Disabled people take no share of the package.
 
 ## [0.6.7] — 2026-12-14
 
