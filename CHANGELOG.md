@@ -56,6 +56,8 @@ match it. Release notes are composed from a version's section below.)_
 - **"Disabled (0 GB — unassigned)" can be chosen again** in a person's allowance settings. Before, once a person left that state there was no way back except a fixed allowance of 0, which also kept them in some totals. Disabled people take no share of the package.
 ### Added
 - **Quota unit choice (GB or GiB).** Netrex counted usage in GiB (1024-based) while most internet providers count their bundle in GB (1000-based), so the provider's number always looked about 7% higher and a bundle typed here really allowed more traffic than the provider's. The Quota page now has a unit choice: keep GiB (the default — nothing changes) or switch to GB so the numbers match your provider exactly. Switching re-reads every quota number in the new unit.
+### Added
+- **You can now choose the DHCP address pool from the dashboard** (Network tab): the range of addresses handed automatically to devices that join, for example 192.168.2.100 to 192.168.2.200. Saving applies immediately and is checked first — the range must sit inside your LAN, and you are warned if it covers the gateway or a static reservation. Devices keep their current address until their lease renews. Nothing changes until you edit it: your existing range stays exactly as it was.
 
 ## [0.6.7] — 2026-12-14
 
