@@ -42,6 +42,8 @@ match it. Release notes are composed from a version's section below.)_
 - **A new install starts with the simple, fast look.** No animated background and softer effects by default, so the dashboard feels quick from the first visit. System → Appearance has one-click "Simple & fast" and "Rich" presets. If your browser already uses the dashboard, your current look stays exactly as it is.
 - **The server-migration "Key" is now called what it is: a public key fingerprint.** It was never a secret — it is safe to show — and the page now says so.
 
+### Added
+- **Speed priority per person.** In a person's settings you can now choose High, Normal, or Low. When the line is busy, High is served first, Normal keeps a fair share, and Low uses only the spare speed left over. When the line is not busy, everyone still gets their full speed. Priority never raises anyone's speed limits, and leaving everyone on Normal (the default) changes nothing at all.
 
 ## [0.6.7] — 2026-12-14
 
